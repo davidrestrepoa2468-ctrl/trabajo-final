@@ -1,0 +1,6 @@
+Sex,age,education,currentSmoker,cigsPerDay,BPMeds,prevalentStroke,prevalentHyp,diabetes,totChol,sysBP,diaBP,BMI,heartRate,glucose
+male,58,2,Yes,20.0,1,0,1,No,245.0,150,95,29.1,78,102
+female,45,3,No,0.0,0,0,0,No,190.0,118,76,22.4,70,85
+male,67,1,Yes,10.0,1,1,1,Yes,260.0,170,100,31.0,82,180
+female,52,4,No,,0,0,0,No,,135,85,26.3,74,95
+male,40,2,Yes,30.0,0,0,0,No,700.0,128,82,27.5,80,88
